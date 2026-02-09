@@ -68,5 +68,6 @@ maintainable, and easy to understand:
 
 
 👤 Author
+
 Jean Piero Parra — React Developer (Trainee / Junior)
 UX-oriented, clean architecture, and maintainable front-end solutions
