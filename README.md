@@ -1,12 +1,12 @@
 # User-Dashboard-App
-React application that displays a list of users with search functionality and detailed information shown in a modal.
+React application that displays and manages a list of users, featuring debounced search and detailed user information displayed in a controlled modal.
 
 ### 🚀 Features
-- Fetch users from the external API
+- Fetch users from an external API
 - Search users by name (debounced)
 - View user details in a controlled modal
 - Smooth CSS animations
-- Clean component architecture
+- Clean and scalable component architecture
 
 ### 🛠️ Tech Stack
 - React
@@ -18,6 +18,7 @@ React application that displays a list of users with search functionality and de
 ### 📚 Concepts Applied
 - Custom Hooks
 - State lifting
+- Derived state
 - Conditional rendering
 - Controlled components
 - Separation of concerns
@@ -38,8 +39,7 @@ During this project, I reinforced and practiced several key React concepts:
 
 ## 🏗 Architectural Decisions
 
-Several architectural decisions were made to keep the project simple,
-maintainable, and easy to understand:
+Several architectural decisions were made to keep the project simple, maintainable, and easy to understand:
 
 - **Custom Hook for data logic**  
   All data fetching, filtering, and search-related state lives inside `useUsers`.
@@ -51,8 +51,7 @@ maintainable, and easy to understand:
 
 - **Controlled modal**  
   The modal does not manage its own open/close state.
-  Instead, it is fully controlled by the parent component (`UserDashboardApp`),
-  making the data flow predictable and easier to debug.
+  Instead, it is fully controlled by the parent component (`UserDashboardApp`), making the data flow predictable and easier to debug.
 
 - **Presentational vs container components**  
   `UserCard` and `UserModal` are presentational components.
